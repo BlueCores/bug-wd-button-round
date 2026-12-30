@@ -1,1 +1,17 @@
+<template>
+<view>
+	<wd-button type="danger" icon="delete" round />
 
+		<wd-text text="border-radius: 50% 自定义圆形 ↓↓↓" style="background-color: #ffcdcd;" />
+		<wd-button type="danger" icon="delete"
+			style="background-color: #F14646;width: 80rpx;height: 80rpx;border-radius: 50%;" />
+
+      </view>
+      </template>
+
+<script setup lang="ts">
+</script>
+
+<style>
+
+</style>
